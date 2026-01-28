@@ -1,0 +1,20 @@
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-25 18:07:28 | AvionDAO.DataHelperSQLiteDAO | path to 'storage\Databases\antCiberDron.sqlite': 'D:\workspace\Clases de la U\AiportProyect-main\storage\Databases' does not exist
+???? SHOW ?? Error al instanciar classDAO<T> 
+????? LOG  ?? 2026-01-25 18:07:28 | FactoryBL.FactoryBL(...) | Ups! Error inesperado. Por favor, contacte al administrador del sistema.
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-25 18:11:05 | AvionDAO.DataHelperSQLiteDAO | path to 'storage\Databases\AirPort.sqlite': 'D:\workspace\Clases de la U\AiportProyect-main\storage\Databases' does not exist
+???? SHOW ?? Error al instanciar classDAO<T> 
+????? LOG  ?? 2026-01-25 18:11:05 | FactoryBL.FactoryBL(...) | Ups! Error inesperado. Por favor, contacte al administrador del sistema.
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-25 18:12:20 | AvionDAO.DataHelperSQLiteDAO | path to 'Storage\Databases\AirPort.sqlite': 'D:\workspace\Clases de la U\AiportProyect-main\Storage\Databases' does not exist
+???? SHOW ?? Error al instanciar classDAO<T> 
+????? LOG  ?? 2026-01-25 18:12:20 | FactoryBL.FactoryBL(...) | Ups! Error inesperado. Por favor, contacte al administrador del sistema.
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-25 18:14:20 | AvionDAO.DataHelperSQLiteDAO | path to ' ..Storage\Databases\AirPort.sqlite': 'D:\workspace\Clases de la U\AiportProyect-main\ ..Storage' does not exist
+???? SHOW ?? Error al instanciar classDAO<T> 
+????? LOG  ?? 2026-01-25 18:14:20 | FactoryBL.FactoryBL(...) | Ups! Error inesperado. Por favor, contacte al administrador del sistema.
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-25 21:25:57 | PaisDestinoDAO.create | [SQLITE_CONSTRAINT_NOTNULL] A NOT NULL constraint failed (NOT NULL constraint failed: PaisDestino.Nombre)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-25 21:26:18 | PaisDestinoDAO.create | [SQLITE_CONSTRAINT_NOTNULL] A NOT NULL constraint failed (NOT NULL constraint failed: PaisDestino.Nombre)
